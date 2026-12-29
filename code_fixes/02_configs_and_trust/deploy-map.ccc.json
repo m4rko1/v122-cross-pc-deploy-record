@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "mappings": [
+    {
+      "archive_prefix": "payload/five-port-mcp/",
+      "target_dir": "C:/Users/ccc/five-port-mcp/"
+    },
+    {
+      "archive_prefix": "payload/external/doubao-mcp/",
+      "target_dir": "C:/Users/ccc/doubao-mcp/"
+    },
+    {
+      "archive_prefix": "payload/external/codex-home/",
+      "target_dir": "D:/sixport-v122/codex-home-reference/"
+    },
+    {
+      "archive_prefix": "payload/external/codex-documents/2026-12-26/mcp/",
+      "target_dir": "C:/Users/ccc/Documents/Codex/2026-12-26/mcp/"
+    },
+    {
+      "archive_prefix": "payload/external/lovart-local-referenced/",
+      "target_dir": "C:/Users/ccc/Documents/Codex/lovart-local-referenced/"
+    },
+    {
+      "archive_prefix": "payload/external/codex-referenced-rea-mcp/scripts/",
+      "target_dir": "C:/Users/ccc/Documents/Codex/rea-scripts-reference/"
+    },
+    {
+      "archive_prefix": "payload/external/miora-state/",
+      "target_dir": "C:/Users/ccc/.five-port-mcp/"
+    },
+    {
+      "archive_prefix": "payload/external/scratch_google_lab_toplevel/",
+      "target_dir": "C:/Users/ccc/five-port-mcp/_scratch_film/google_lab/"
+    },
+    {
+      "archive_prefix": "payload/external/workbuddy-other-workspaces/",
+      "target_dir": "C:/Users/ccc/Documents/six-port-archive/workbuddy-other-workspaces/"
+    },
+    {
+      "archive_prefix": "payload/external/current-workspace-2026-12-24-18-28-26/",
+      "target_dir": "C:/Users/ccc/Documents/six-port-archive/current-workspace-2026-12-24-18-28-26/"
+    },
+    {
+      "archive_prefix": "deliverables_samples/",
+      "target_dir": "C:/Users/ccc/Documents/six-port-archive/deliverables_samples/"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "five-port-orchestrator": {
+      "command": "C:/Users/ccc/.workbuddy/binaries/node/versions/22.23.4-6/node.exe",
+      "args": [
+        "C:/Users/ccc/five-port-mcp/server.mjs"
+      ],
+      "env": {
+        "BLENDER_MCP_BLENDER_EXE": "C:/Users/ccc/AppData/Local/Blender Foundation/blender-4.2.17-windows-x64/blender.exe",
+        "BLENDER_MCP_UVX": "C:/Users/ccc/.local/bin/uvx.exe",
+        "FIVE_PORT_LIVE_READ_PROBES": "1",
+        "FIVE_PORT_WORKSPACE": "C:/Users/ccc/five-port-mcp",
+        "DOUBAO_MCP_SERVER": "C:/Users/ccc/doubao-mcp/server.mjs"
+      }
+    },
+    "doubao-cli": {
+      "command": "C:/Users/ccc/.workbuddy/binaries/node/versions/22.23.4-6/node.exe",
+      "args": [
+        "C:/Users/ccc/doubao-mcp/server.mjs"
+      ]
+    }
+  }
+}

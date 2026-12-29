@@ -1,0 +1,56 @@
+{
+  "glbPath": "C:/Users/ccc/WorkBuddy/2026-12-29-22-44-57/miora_christmas_tree_3d/tripo_3d_3_1/christmas_tree_tripo.glb",
+  "meshObjects": 1,
+  "objects": 5,
+  "vertices": 785810,
+  "polygons": 1452866,
+  "triangles": 1452866,
+  "materials": 1,
+  "images": [
+    {
+      "name": "Color_9b2e0aab-8165-41ef-a0f7-9b51fc7bbb2f",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "NormalGL_9b2e0aab-8165-41ef-a0f7-9b51fc7bbb2f",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    },
+    {
+      "name": "ORM_9b2e0aab-8165-41ef-a0f7-9b51fc7bbb2f",
+      "size": [
+        2048,
+        2048
+      ],
+      "packed": true
+    }
+  ],
+  "bboxMin": [
+    -0.2962464690208435,
+    -0.29445308446884155,
+    -0.5
+  ],
+  "bboxMax": [
+    0.2962464690208435,
+    0.29445308446884155,
+    0.5
+  ],
+  "dimensions": [
+    0.592492938041687,
+    0.5889061689376831,
+    1.0
+  ],
+  "rendered": [
+    "C:/Users/ccc/WorkBuddy/2026-12-29-22-44-57/miora_christmas_tree_3d/tripo_3d_3_1/miora_3d_render_front.png",
+    "C:/Users/ccc/WorkBuddy/2026-12-29-22-44-57/miora_christmas_tree_3d/tripo_3d_3_1/miora_3d_render_three_quarter.png",
+    "C:/Users/ccc/WorkBuddy/2026-12-29-22-44-57/miora_christmas_tree_3d/tripo_3d_3_1/miora_3d_render_side.png",
+    "C:/Users/ccc/WorkBuddy/2026-12-29-22-44-57/miora_christmas_tree_3d/tripo_3d_3_1/miora_3d_render_back.png"
+  ]
+}
